@@ -1,0 +1,37 @@
+[
+  {
+    "key": "2026-12-31|oman professional league|sur vs dhofar|match outcome|home win",
+    "date": "2026-12-31",
+    "league": "Oman Professional League",
+    "fixture": "Sur vs Dhofar",
+    "market": "Match outcome",
+    "selection": "Home win",
+    "odds": 2.8,
+    "stake": 1.5,
+    "model": 57.1,
+    "bookie": 35.7,
+    "prices": "2.80 · 3.15 · 2.40",
+    "status": "UPCOMING",
+    "outcome": "PENDING",
+    "result": "",
+    "rawResult": ""
+  },
+  {
+    "key": "2026-12-30|mor botola pro|difaa el jadida vs maghreb fès|match outcome|draw",
+    "date": "2026-12-30",
+    "league": "MOR Botola Pro",
+    "fixture": "Difaa EL Jadida vs Maghreb Fès",
+    "market": "Match outcome",
+    "selection": "Draw",
+    "odds": 2.85,
+    "stake": 1.4,
+    "model": 57.1,
+    "bookie": 35.1,
+    "prices": "3.55 · 2.85 · 2.20",
+    "status": "CLOSED",
+    "outcome": "WON",
+    "result": "0-0",
+    "rawResult": "Result: 0-0 · closed +"
+  }
+]
+
